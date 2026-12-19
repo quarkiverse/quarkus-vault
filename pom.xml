@@ -36,7 +36,7 @@
     <quarkus.version>4.0.0</quarkus.version>
     <jandex.version>3.6.1</jandex.version>
     <assertj.version>3.27.7</assertj.version>
-    <wiremock.version>3.13.2</wiremock.version>
+    <wiremock.version>3.13.3</wiremock.version>
     <aws-sdk.version>2.61.1</aws-sdk.version>
     <wiremock-maven-plugin.version>7.3.0</wiremock-maven-plugin.version>
     <sundrio-maven-plugin.version>0.400.1</sundrio-maven-plugin.version>
